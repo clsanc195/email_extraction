@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets / local config
+.env
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+nohup.out

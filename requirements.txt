@@ -1,0 +1,9 @@
+# Workflow package (portable core)
+langgraph>=0.4
+langchain-anthropic>=0.3
+langchain-core>=0.3
+pydantic>=2
+
+# Serving layer (not needed if you only port email_workflow/)
+fastapi>=0.115
+uvicorn[standard]>=0.30
